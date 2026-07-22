@@ -1,0 +1,27 @@
+{
+  "name": "savas-evrimi",
+  "version": "1.1.0",
+  "description": "Savaş Evrimi - Strateji Savaş Oyunu",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "author": "YSN",
+  "license": "MIT",
+  "build": {
+    "appId": "com.ysn.savasevrimi",
+    "productName": "Savaş Evrimi",
+    "win": {
+      "target": "portable",
+      "icon": "icon.png"
+    },
+    "portable": {
+      "artifactName": "SavasEvrimi.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}
